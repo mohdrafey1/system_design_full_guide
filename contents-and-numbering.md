@@ -1,6 +1,6 @@
 # Contents and Chapter Numbering
 
-This is the authoritative chapter map for the book. Every cross-reference from Chapter 3 onward uses these numbers. Total: 118 chapters across 9 parts.
+This is the authoritative chapter map for the book. Every cross-reference from Chapter 3 onward uses these numbers. Total: 145 chapters across 9 parts.
 
 **Revision note.** The original plan listed 194 chapters. Many of those were sub-topics of a single idea rather than chapters in their own right: Token Bucket, Leaky Bucket, and Sliding Window are three algorithms inside one rate-limiting chapter, not three chapters. TinyURL and Bitly are the same design as URL Shortener with different constraints. Splitting them produced chapters that could not follow the twenty-section structure honestly, because sections like "Trade-offs" and "Failure Handling" only become meaningful when the alternatives sit side by side.
 
